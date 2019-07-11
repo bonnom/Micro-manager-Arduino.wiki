@@ -1,3 +1,3 @@
 Welcome to the Micro-manager-Arduino wiki!
 
-Better guides will be posted here
+Overall information about micro-manager and Arduino will be posted here.
