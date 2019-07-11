@@ -11,7 +11,9 @@ There are two ways to install the Arduino-compatible board drivers, the first is
 
 [Source Drivers](https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation)
 
-### CH340G, _used on a lot of Arduino-compatible boards from China_:
+### CH340G:
+* Used on a lot of Arduino-compatible boards from China
+
 [Windows Drivers](https://cdn.sparkfun.com/assets/learn_tutorials/8/4/4/CH341SER.EXE)
 
 [Source Drivers](https://www.sparkfun.com/products/14050)
