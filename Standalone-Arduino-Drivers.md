@@ -1,4 +1,4 @@
-On windows 10 the Arduino-compatible board drivers are automatically installed when inserting the device into the computer, but this is not the case for windows 7 and below.
+On windows 10 the Arduino-compatible board drivers are automatically, but this is not the case for windows other windows versions.
 
 There are two ways to install the Arduino-compatible board drivers, the first is to install the Arduino IDE and than the installing the board under boards-manager. The second way is to install the standalone driver packages. These are listed below.
 
