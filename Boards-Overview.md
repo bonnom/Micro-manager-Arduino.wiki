@@ -1,3 +1,4 @@
+## ESP32
 ### Advantages ESP32
 * Dual-core 240 Mhz CPU
 * 18 ADC (Not all are implemented)
