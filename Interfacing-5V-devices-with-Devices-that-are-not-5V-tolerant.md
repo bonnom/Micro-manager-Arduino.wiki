@@ -2,6 +2,7 @@
 The M0, M4 boards from Adafruit and the esp32 boards work on 3.3V and don't have 5V tolerant inputs.
 This means that putting a 5V signal on these boards can damage the device.
 This is a problem because the majority of laboratory equipment send out digital signals at 5V!
+
 "Level conversion" (Also called Level Shifting) is needed to connect these boards with the output of a 5V device.
 
 In this case this means that a 5V signal gets lowered to 3.3V.
