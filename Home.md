@@ -1,3 +1,3 @@
 Welcome to the Micro-manager-Arduino wiki!
 
-Overall information about micro-manager and Arduino will be posted here.
+This wiki is for getting the Arduino 32 bit boards working with micro-manager
