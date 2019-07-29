@@ -1,1 +1,0 @@
-Getting started with Arduino and Micro-manager
