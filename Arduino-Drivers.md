@@ -18,6 +18,11 @@ There are two ways to install the Arduino-compatible board drivers, the first is
 
 [Source Drivers](https://www.sparkfun.com/products/14050)
 
+### SiLabs Drivers
+* Used on a lot of arduino-compatible boards
+
+(Drivers) [https://www.silabs.com/products/development-tools/software/usb-to-uart-bridge-vcp-drivers]
+
 ### Teensy Serial Drivers:
 [Windows Serial Installer](https://www.pjrc.com/teensy/serial_install.exe)
 
